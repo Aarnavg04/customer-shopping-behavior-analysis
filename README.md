@@ -60,6 +60,26 @@ Ten queries written against the PostgreSQL table `customer_behavior.customer`:
 
 ---
 
+## Key Results
+
+Answers to the SQL business questions above, computed against the cleaned 3,900-row dataset:
+
+| Question | Result |
+|---|---|
+| Revenue by gender | Male \$157,890 (68% of customers) vs. Female \$75,191 |
+| Discount users spending above average (\$59.76) | 839 customers |
+| Top-rated products | Gloves (3.86), Sandals (3.84), Boots (3.82), Hat (3.80), Skirt (3.78) avg. rating |
+| Avg. purchase: Express vs. Standard shipping | \$60.48 vs. \$58.46 — a \$2.02 difference |
+| Subscribers vs. non-subscribers | Non-subscribers: 2,847 customers, \$59.87 avg spend, \$170,436 total. Subscribers: 1,053 customers, \$59.49 avg spend, \$62,645 total |
+| Highest discount-rate products | Hat (50.0%), Sneakers (49.7%), Coat (49.1%), Sweater (48.2%), Pants (47.4%) |
+| Customer segments (New / Returning / Loyal) | New: 83, Returning: 701, Loyal: 3,116 |
+| Repeat buyers (>5 previous purchases) by subscription | 2,518 non-subscribers vs. 958 subscribers |
+| Revenue by age group | Young Adult \$62,143 > Middle-aged \$59,197 > Adult \$55,978 > Senior \$55,763 |
+
+**Takeaway:** subscription status barely moves average spend per transaction (\$59.49 vs. \$59.87) — subscriber revenue is lower mainly because there are fewer subscribers, not because they spend less per visit. That's a materially different story than "subscribers are more valuable," and it's the kind of thing a purely visual dashboard can hide.
+
+---
+
 ## Power BI Dashboard
 
 The `customer_behavior_dashboard.pbix` file contains an interactive dashboard visualizing key metrics including revenue breakdowns, customer segments, product performance, and purchasing patterns by season and location.
